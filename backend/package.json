@@ -2,11 +2,10 @@
   "name": "community-website",
   "version": "1.0.0",
   "description": "HITK Community Website",
-  "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js",
+    "dev": "node init && nodemon index.js",
+    "start": "node init && node index.js",
     "lint": "eslint . --format table",
     "lint:fix": "eslint . --fix --format table",
     "test": "mocha tests --recursive --timeout 15000 --exit"
